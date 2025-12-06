@@ -1,0 +1,7 @@
+{
+  "name": "Copy of  Praise El Study App",
+  "description": "An AI-powered self-study companion for Nigerian students (Primary 1 - SS3), featuring curriculum-based breakdowns, gamified ranking, coding tutorials, and multimedia learning tools.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
